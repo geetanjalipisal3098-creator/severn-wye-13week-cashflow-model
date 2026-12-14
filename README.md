@@ -28,17 +28,17 @@ The model is designed to answer three treasury and commercial questions:
 ## Model Snapshots
 
 ### 1. Executive Treasury & Liquidity Summary
-![Executive Treasury and Liquidity Summary](images/executive_summary.png)
+![Executive Treasury and Liquidity Summary](images/executive%20summary.png)
 
 ### 2. 13-Week Direct Cash Flow Model
-![13-Week Direct Cash Flow Model](images/13week_cash_model.png)
+![13-Week Direct Cash Flow Model](images/13%20week%20cash%20model.png)
 
 ### 3. Working Capital Levers & Scenario Comparison
-![Working Capital Levers and Scenario Comparison](images/working_capital_levers.png)
+![Working Capital Levers and Scenario Comparison](images/working%20capital%20levers.png)
 
 ## Modeling Standards and Workbook Architecture
 
-The master workbook (`Final_Portfolio_Deliverables/Severn_Wye_13Week_Cash_and_WC_Model_FINAL.xlsx`) is macro-free and built with dynamic lag formulas and scenario toggles:
+The master workbook (`Final Portfolio Deliverables/13 Week Cash and WC Model.xlsx`) is macro-free and built with dynamic lag formulas and scenario toggles:
 - **Color Coding:** Blue font for hardcoded inputs, black font for same-sheet formulas, and green font for cross-sheet links.
 - **Tabs Included:**
   - `Executive_Summary`: Baseline vs. Combined Plan KPI comparison, weekly cash trajectory, and liquidity buffer checks.
@@ -49,16 +49,16 @@ The master workbook (`Final_Portfolio_Deliverables/Severn_Wye_13Week_Cash_and_WC
 ## Repository Structure
 
 ```text
-Final_Portfolio_Deliverables/
-  Severn_Wye_13Week_Cash_and_WC_Model_FINAL.xlsx
-  Severn_Wye_Treasury_Liquidity_Memo.pdf
+Final Portfolio Deliverables/
+  13 Week Cash and WC Model.xlsx
+  Treasury Liquidity Memo.pdf
 Raw Data/
-  Severn_Wye_13_Week_Cash_Flow_Dataset.csv
-  Severn_Wye_13_Week_Cash_Flow_Dataset.xlsx
+  13 Week Cash Flow Dataset.csv
+  13 Week Cash Flow Dataset.xlsx
 images/
-  executive_summary.png
-  13week_cash_model.png
-  working_capital_levers.png
+  executive summary.png
+  13 week cash model.png
+  working capital levers.png
 .gitignore
 README.md
 ```
